@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-navy-950 text-gray-100 font-sans antialiased overflow-x-hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    @apply font-serif tracking-tight;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B1325;
+}
+::-webkit-scrollbar-thumb {
+  background: #C5A038;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E5CD82;
+}
+
+/* Glassmorphism & custom utility classes */
+.glass-dark {
+  background: rgba(11, 19, 37, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F7F1D9 0%, #D4AF37 50%, #B08826 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #D4AF37 0%, #B08826 100%);
+}
+
+.gold-gradient-border {
+  border-image: linear-gradient(to right, #D4AF37, #E5CD82, #B08826) 1;
+}
